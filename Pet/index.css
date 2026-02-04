@@ -1,0 +1,282 @@
+ #map { 
+    height: 250px; 
+    width: 100%; 
+    border-radius: 25px;
+    box-shadow: 8px 8px 5px;
+}
+/* botão para o topo*/
+#btnTopo{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ff3366;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 50%;
+    font-size: 16px;
+    cursor: pointer;
+    display: none;
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+#btnTopo:hover{
+    transform: scale(1.2);
+}
+/*/////////////////////////*/
+
+/* faz parte do header */
+.titulo-site{
+    text-decoration: none;
+    color: palevioletred;
+    transition: color 0.3s;
+}
+.titulo-site:hover{
+    color: #ff3366;
+}
+header{
+    background-color: #ff99cc;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: padding 0.3 ease;
+}
+header.shrink{
+    padding: 1px 3px 5px 6px;
+}
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header img{
+    height: 50px;
+    border-radius: 50%;
+}
+header h1{
+    font-family: 'Pacifico', cursive;
+    color: #ff3366;
+    border-radius: 15px;
+    margin: 0;
+    font-size: 1.5rem;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 8px 15px;
+    background: #ff66b2;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+nav a:hover{
+    background: white;
+    color: #ff3366;
+}
+h1{
+            font-family: 'Pacifico', cursive;
+            text-align: left;
+            color: #ff3366; /* Rosa forte */
+            background-color: white;
+            padding: 20px;
+            border-bottom: 5px solid #ff99cc;
+            font-size: 2.5rem;
+}
+/*///////////////////////////*/
+
+.Logo{
+    width: 40px;   
+    height: auto; 
+}
+
+body{
+           font-family: 'Poppins', sans-serif;
+            background-color: #ffe6f0; /* Rosa clarinho */
+            margin: 0;
+}
+
+/*--------------- HERO -----------------*/
+.hero{
+    background: url('imagens/pexels-francesco-altamura-958261-12489991.jpg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+.hero-texto {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    
+}
+.hero:hover .hero-texto{
+    opacity: 1;
+    transform: translateY(0);
+}
+.btn-rosa{
+    background: #ff3399;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+.btn-rosa:hover{
+    background: #e73370;
+    
+}
+/*/////////////////////////////////////////////////*/
+/*---------------------CARDS-----------------------*/
+.sobre{
+    gap: 20px;
+    padding: 50px 20px;
+    text-align: center;
+}
+.sobre h2 span{
+    color: #ff3399;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.card img{
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+/*//////////////////////////////////////////////////*/
+/*///////////////////////MAPA///////////////////////*/
+.localização{
+    padding: 50px 20px;
+    text-align: center;
+}
+#map {
+    
+    width: 90%;
+    height: 200px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+/*//////////////////////////////////////////////////*/
+/*/////////////////////CATALOGO////////////////////*/
+.Info_{
+           margin: 50px; 
+           border-radius: 15px; 
+           padding: 20px;
+           background-color: rgba(255, 255, 255, 0.945);
+           box-shadow: 0px 6px 12px rgba(0,0,0,0.3); 
+}
+.Info_::before {
+            content: "🐾";
+            font-size: 2rem;
+            display: block;
+            text-align: center;
+            margin-bottom: 10px;
+            color: #ff3366;
+}
+.produtos, .Animais{
+            background: #fff;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+            text-align: center;
+            padding: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.produtos:hover, .Animais:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.3);
+}
+/* Grid reponsivo */
+.Info_ > div{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Imagens */
+.produtos img, .Animais img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.produtos p:last-child,
+.Animais p:last-child{
+    font-weight: bold;
+    color: #e60073;
+    font-size: 18px;
+}
+.bg{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('imagens/Golden.webp') center/cover no-repeat;
+        filter: blur(8px); /* desfoca a imagem */
+        z-index: -1; /* manda pro fundo */
+}
+.BLA{
+    width: 230;
+}
+/*//////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
+
+/*Grade para os produtos*/
+.grade-produtos, .grade-animais{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Card de cada produto*/
+.preco{
+    font-weight: bold;
+    color: #e60073;
+    font-size: 18px;
+}
+
+/*botão comprar*/
+.btn-comprar{
+    background: #ff3399;
+    color: white;
+    border: none;
+    padding:  15px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+.btn-comprar:hover{
+    background: #cc0066;
+    transform: scale(1.1);
+}
+/*//////////////////////////////////////\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
+/*////////////////////////FOOTER///////////////////*/
+footer{
+    background: #ff3399;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 4px solid #cc0066;
+}
+/*////////////////////////////////////////////////*/
+html{
+    scroll-behavior: smooth;
+}

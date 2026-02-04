@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop157</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="icon" type="image/png" href="Logoyipo_hellyki9tty.jfif">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+    
+    <!-- Botao para voltar ao topo-->
+     <button id="btnTopo">⬆</button>
+
+    <header>
+        <div class="logo">
+            <img src="imagens/Logo_helloKitty.jfif" alt="logo PetShop157">
+            <h1><a href="index.html" class="titulo-site">PetShop157</a></h1>
+        </div>
+        <nav>
+            <a href="catologo.html">Catálogo</a>
+            <a href="Motivos.html">Motivos</a>
+            <a href="Cadastro.html">Cadastro</a>
+            <a href="#map">Localização</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-texto">
+            <h2>O melhor para seu Pet com carinho e estilo!</h2>
+            <p>Produtos, acessórios e serviços para deixar seu bichinho ainda mais feliz.</p>
+            <a href="catologo.html" class="btn-rosa">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE -->
+     <section class="sobre">
+        <h2>Por que escolher a <span>PetShop157</span>?</h2>
+        <div class="cards">
+          <div class="card">
+            <img src="imagens/ração_cachorro.webp" alt=""> 
+            <h3>Produtos de Qualidade</h3>
+            <p>Rações, brinquedos e acessórios selecionados com carinho.</p>             
+          </div>
+          <div class="card">
+            <img src="https://rnpet.com.br/wp-content/uploads/2021/02/banho-tosa-diferenciado.jpg" alt="">
+            <h3>Banho & Tosa</h3>
+            <p>Deixe seu pet limpo e estiloso com nossos profissionais.</p>
+          </div>
+          <div class="card">
+            <img src="imagens/Golden.webp" alt="">
+            <h3>Animais</h3>
+            <p>Filhotes de várias raças esperando por uma família.</p>
+          </div>  
+        </div>
+     </section>
+     
+     <!-- FOOTER -->
+    <footer>
+        <p>📞 (33) 98717-3166 | ✉️ @pet157Belvedere</p>
+        <p>Rua dos Bobos nº 0 - Bairro Jacintopinto</p>
+        <p>© 2025 PetShop157 - Todos os direitos reservados</p>
+    </footer>
+
+   <!-- LOCALIZAÇÃO -->
+     <section class="localização">
+        <h2>📍 Localização da nossa loja</h2>
+        <div id="map"></div>
+     </section>
+    <script>
+        var map = L.map('map').setView([-23.5505, -46.6333], 13); // São Paulo
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 19,
+          attribution: '&copy; OpenStreetMap'
+        }).addTo(map);
+        L.marker([-23.5505, -46.6333]).addTo(map).bindPopup("São Paulo");
+    </script>
+    <script src="índex.js"></script>
+</body> 
+</html>
